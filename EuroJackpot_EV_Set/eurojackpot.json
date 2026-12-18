@@ -1,9 +1,34 @@
 {
  "game": "eurojackpot",
- "generatedAt": "2026-12-16T08:16:15.327369+00:00",
+ "generatedAt": "2026-12-18T21:26:11.766474+00:00",
  "source": "https://www.veikkaus.fi/api/draw-results/v1/games/EJACKPOT",
- "count": 204,
+ "count": 205,
  "draws": [
+  {
+   "id": "eurojackpot-1017",
+   "game": "eurojackpot",
+   "gameName": "Eurojackpot",
+   "drawnAt": "2026-12-18T18:04:00+00:00",
+   "numbers": [
+    2,
+    17,
+    26,
+    40,
+    46
+   ],
+   "extra": {
+    "label": "Euro numbers",
+    "numbers": [
+     4,
+     6
+    ]
+   },
+   "jackpot": 46000000.0,
+   "jackpotWinners": 0,
+   "totalWinners": 769348,
+   "currency": "EUR",
+   "source": "veikkaus.fi"
+  },
   {
    "id": "eurojackpot-1016",
    "game": "eurojackpot",
